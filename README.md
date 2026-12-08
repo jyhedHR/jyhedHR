@@ -14,17 +14,26 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer** who builds reliable, scalable software across the stack, from full-stack apps and microservices to DevOps automation and AI-powered tools.
+I'm a **Software Engineer** who builds reliable, scalable software across the stack, from full-stack apps and microservices to DevOps automation and AI-powered tools. Through three internships and several projects, I've turned manual, error-prone processes into automated, observable, and AI-assisted systems.
 
 **What I do**
-- 🧩 **Full-Stack Development:** React, Node.js, Spring Boot, Symfony, Laravel
-- ⚙️ **DevOps & Automation:** CI/CD with Jenkins, Docker, and GitHub Actions; monitoring with SonarQube and Grafana
+- 🧩 **Full-Stack Development:** React, Angular, Node.js, Spring Boot, Laravel, Symfony
+- ⚙️ **DevOps & Automation:** CI/CD with Jenkins, Docker, and GitHub Actions; infrastructure with Ansible and Terraform; monitoring with SonarQube and Grafana
 - 🤖 **AI Systems:** LLM-powered workflows and assistants (Ollama, Qwen2.5), computer vision, and NLP
 - ☸️ **Cloud-Native:** Docker, Kubernetes, and standardized VPS deployments
 
-**Currently:** exploring AI-driven observability and LLM agents for automation.
+**Currently:** building an AI-powered DevOps monitoring system with computer vision and LLM agents.
 
 📫 **Open to Software Engineering opportunities** across backend, full-stack, DevOps, and AI. Let's connect!
+
+---
+
+## 🎓 Education
+
+**ESPRIT – Private Higher School of Engineering and Technology, Tunis** (2021 – 2026)
+Engineering Degree in Computer Engineering
+- Bachelor Cycle (2021 – 2023)
+- Engineering Cycle (2023 – 2026)
 
 ---
 
@@ -39,11 +48,30 @@ I'm a **Software Engineer** who builds reliable, scalable software across the st
 
 ## 💼 Experience
 
-### 🔧 DevOps Intern – Abshore (Jul 2024 – Aug 2024)
-- Built CI/CD pipeline automation with **Docker, Jenkins, and Selenium**
-- Automated Symfony deployments with **GitHub Webhooks**
+### 🔍 AI-Powered DevOps Monitoring: Visual Infrastructure Auditor (2026)
+*Personal project*
+- Building a self-hosted system, deployed with **Ansible**, that uses **computer vision** to detect visual anomalies on **Kubernetes/Grafana** dashboards
+- An **LLM agent** correlates findings with logs and generates plain-language incident summaries
+- Goal: deepen expertise in AI-driven observability and agentic DevOps
 
-### 🖥️ IT Staff – Tunisie Telecom (Aug 2022 – Sep 2022)
+### 🤖 Elitecom – CulturAI, Workflow & Automation Project (Feb 2026 – Jul 2026)
+- Designed and built **CulturAI**, a workflow automation platform for cultural funding, partnership, and sponsorship requests
+- Built a **Camunda** backoffice with an embedded **BPMN Modeler**
+- Developed an **LLM-assisted generator** (Qwen2.5:7b via **Ollama**) that turns plain-language descriptions into workflows
+- Created a **multilingual email assistant** (Arabic, French, English)
+- Automated multi-level approval workflows and connected the platform's components through **REST APIs**, reducing manual effort for artists and cultural organizations
+
+### 🐳 Axess Logistique – Docker Migration & Deployment Standardization (Jun 2025 – Aug 2025)
+- Automated the migration of enterprise applications to **Docker**-based environments using **Dokploy**
+- Standardized reusable deployment workflows on **VPS** infrastructure
+- Achieved more reliable, scalable, and reproducible deployments while reducing environment-related failures
+
+### 🔧 Abshore – CI/CD Pipeline Automation (Jul 2024 – Sep 2024)
+- Built automated CI/CD pipelines for **Symfony** applications using **Jenkins** and **Docker**
+- Added automated UI testing with **Selenium**
+- Accelerated release cycles and improved software quality through automated testing and consistent, repeatable delivery
+
+### 🖥️ Tunisie Telecom – IT Staff (Aug 2022 – Sep 2022)
 - Supported IT operations and ensured performance reliability
 
 ---
@@ -52,35 +80,43 @@ I'm a **Software Engineer** who builds reliable, scalable software across the st
 
 ### 🤖 AI & Automation
 
-#### 🧠 LLM Workflow Generator & Multilingual Email Assistant
-> Ollama | Qwen2.5 | Camunda | BPMN | n8n
-- Generates workflows with an LLM and integrates them with Camunda/BPMN approval processes
-- Email assistant supporting Arabic, French, and English
+#### 🔍 Visual Infrastructure Auditor (2026)
+> Computer Vision | Kubernetes | Grafana | LLM Agent | Ansible
+- Self-hosted system that detects visual anomalies on Kubernetes/Grafana dashboards
+- LLM agent correlates findings with logs and generates incident summaries
 <!-- 🔗 Add repo link here -->
 
-#### 📊 AI-Driven Observability Tool
-> Kubernetes | Grafana | LLM Agent | Docker
-- Self-hosted tool that detects anomalies on Kubernetes/Grafana dashboards
-- Generates incident summaries automatically with an LLM agent
+#### 🧠 CulturAI: Workflow Automation Platform (2026)
+> Camunda | BPMN | Ollama | Qwen2.5 | REST APIs
+- LLM-assisted workflow generator and multilingual (Arabic, French, English) email assistant
+- Multi-level approval workflows for cultural funding and sponsorship requests
 <!-- 🔗 Add repo link here -->
 
-#### 👁️ Computer Vision & NLP Applications
-> Python | OpenCV | NLP
-- Facial recognition, resume analysis, and real-time pose estimation for exercise feedback
+#### 🏋️ AI Sports Coach (2025)
+> Computer Vision | Pose Estimation | Laravel
+- Real-time webcam input with pose estimation and joint angle analysis for exercise feedback
+- Full Laravel backend for user and session management
 <!-- 🔗 Add repo link here -->
 
 ### ⚙️ DevOps
 
-#### 🔁 DevOps CI/CD Pipeline
-> Jenkins | SonarQube | Nexus | GitHub | JUnit
+#### 🛡️ DevOps Automation & Monitoring Platform (2025)
+> Jenkins | SonarQube | Docker | Docker Compose | Grafana | Nexus | JUnit
+- Automated CI/CD, code-quality, and containerization workflow
+- Centralized Grafana monitoring for delivery reliability, code quality, and security visibility
 - Quality gates, webhook triggers, and artifact management
 
-#### 🐳 Docker Migration & VPS Deployment
-> Docker | Dokploy | Docker Compose | Grafana | SonarQube
-- Standardized deployments to reduce environment-related failures
-- Code quality and monitoring stack with SonarQube and Grafana
+#### 🐳 Docker Migration & VPS Deployment (2025)
+> Docker | Dokploy | VPS
+- Standardized, reusable deployment workflows that reduce environment-related failures
 
 ### 💻 Full-Stack & Mobile
+
+#### 🎓 TRELIX: Intelligent E-Learning Platform (2025)
+> React | Spring Boot | REST APIs | Docker | Jenkins | SonarQube
+- End-to-end e-learning platform with AI-based facial recognition and NLP-driven resume analysis
+- Deployed through Dockerized CI/CD pipelines with real-time monitoring
+<!-- 🔗 Add repo link here -->
 
 #### 📚 E-Learning Platform (MERN Stack)
 > MongoDB | Express.js | React.js | Node.js | Docker | Jenkins
@@ -108,18 +144,22 @@ I'm a **Software Engineer** who builds reliable, scalable software across the st
 
 ## 🧠 Skills
 
-| 💻 Languages & Databases | 🛠️ Frameworks & Tools | 🧪 DevOps & Cloud | 🤖 AI & Automation |
-|--------------------------|------------------------|--------------------|---------------------|
-| Python, Java, TypeScript | React, Node.js, Express | Docker, Kubernetes | Ollama, Qwen2.5 |
-| JavaScript, C++, C# | Spring Boot, Symfony, Laravel | Jenkins, GitHub Actions | LLM Integration |
-| SQL, MySQL, MongoDB, H2 | Angular, JavaFX, Qt | SonarQube, Nexus, Grafana | Prompt Engineering |
-| GraphQL | Camunda, Arduino | Selenium, JUnit, Mockito | n8n, NLP, Computer Vision |
+| 💻 Languages & Databases | 🛠️ Backend, APIs & Frontend | 🧪 DevOps & Automation | 🔐 DevSecOps & Monitoring | 🤖 AI & Workflow |
+|---|---|---|---|---|
+| Python, Java | Spring Boot, Laravel | CI/CD, Jenkins | SonarQube, JaCoCo | Computer Vision, NLP |
+| TypeScript, JavaScript, C++ | Node.js, Express.js, Django | GitHub Actions | Selenium, Wazuh | spaCy |
+| MySQL, Oracle | React, Angular | Docker, Docker Compose | Grafana | LLM Integration & Prompt Engineering |
+| MongoDB, H2 | Tailwind CSS | Kubernetes, Terraform | | OpenAI APIs, Ollama |
+| Firebase, Supabase | RESTful APIs, Postman | Ansible, Dokploy, n8n, Git | | Camunda |
 
 ---
 
 ## 📜 Certifications
 
-- **Apollo GraphQL** – Apr 2025
+- **AWS Academy Cloud Foundations** – 2025
+- **Hashgraph Developer** – 2025
+- **GraphQL Developer** – 2025
+- **CCNA: Switching, Routing, and Wireless Essentials** – 2024
 - **IEEE Cyber Security Challenge** – Dec 2024
 - **IEEE DeepFake Forensics Challenge** – Dec 2023
 
@@ -129,7 +169,7 @@ I'm a **Software Engineer** who builds reliable, scalable software across the st
 
 - 🇹🇳 Arabic – Native
 - 🇫🇷 French – Fluent
-- 🇺🇸 English – Professional
+- 🇺🇸 English – Fluent
 
 ---
 
